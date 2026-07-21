@@ -1,0 +1,7 @@
+{
+  "log_group": "app/api",
+  "level": "ERROR",
+  "message": "Unhandled exception in /checkout endpoint: NullPointerException",
+  "timestamp": "2026-07-20T10:15:30Z",
+  "source": "checkout-service-pod-7d9f4"
+}
